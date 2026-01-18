@@ -1,0 +1,12 @@
+<div style="border: 1px solid; padding: 100px; width: 300px; margin: auto;">
+    <form method="post">
+        Nombre 1: <input type="text" name="nombre1" required><br><br>
+        Nombre 2: <input type="text" name="nombre2" required><br><br>
+        Nombre 3: <input type="text" name="nombre3" required><br><br>
+<button type="submit" style="background: blue; color: white;">Enviar</button>
+    </form>
+    {% if nombre %}
+        <p>El nombre con mayor cantidad de caracteres es: {{ nombre }}</p>
+        <p>El nombre tiene: {{ cantidad }} caracteres</p>
+    {% endif %}
+</div>
